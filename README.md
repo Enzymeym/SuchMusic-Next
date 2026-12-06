@@ -16,7 +16,7 @@
 
 ---
 
-> 这是 SuchMusic (Legacy) 的完全重构版本：从 Electron 多进程迁到 **Avalonia 12 + .NET 10 单进程**，目标是一个可插拔、占用友好的跨平台播放器。
+> 这是 Such Music (Legacy) 的完全重构版本：从 Electron 迁移至 **Avalonia 12 + .NET 10 单进程**，目标是一个可插拔、占用友好的跨平台播放器。
 >
 
 ## 项目特性
