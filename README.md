@@ -111,25 +111,6 @@ dotnet run --project src/SuchMusic.App -- --shot tmp-shot/player.png --page play
 
 更多参数（`--q` 搜索、`--playlist-tab`、`--queue`、`--scroll-probe` 等）见 `src/SuchMusic.App/Program.cs`。
 
-## 路线图
-
-| 阶段 | 范围 | 状态 |
-| --- | --- | --- |
-| P0 | 窗口 + 设计令牌 + 导航 | ✅ |
-| P1 | `audio-ffi` + 播放控制 | ✅ |
-| P2 | 本地曲库迁移 | ✅ |
-| P3 | 播放页 + 流体背景 + 歌词 + 交叉淡化 | ✅ |
-| P4 | 在线音源 + 插件宿主 | ✅ |
-| P5 | 打包 / 更新 / 迁移向导 / 跨平台 | ⬜ |
-
-## 已知限制
-
-- **仅 Windows**：WASAPI 与 SMTC 均为 Windows 实现，macOS / Linux 音频后端未开始
-- **部分格式待接入**：APE / WavPack / DSD 在解码层标注为「需要 FFmpeg 引擎」，当前未启用
-- **尚未实现**：Subsonic / Navidrome / Jellyfin / Emby、下载管理、标签编辑、频谱可视化、桌面歌词 / 任务栏歌词窗口、MPRIS / Discord RPC
-- **单进程代价**：缺少 Electron 的渲染进程隔离，UI 侧未处理的异常会直接影响整个应用（崩溃边界与插件超时熔断仍在补齐）
-- **无安装包**：P5 未开始，目前只能从源码运行
-
 ## 开源协议 / License
 
 此项目以 [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) 授权。
